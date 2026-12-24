@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ATT_Paternidades</fullName>
     <actionOverrides>
         <actionName>View</actionName>
         <comment>Action override created by Lightning App Builder during activation.</comment>
@@ -30,15 +31,6 @@
     <actionOverrides>
         <actionName>View</actionName>
         <comment>Action override created by Lightning App Builder during activation.</comment>
-        <content>Campa_a</content>
-        <formFactor>Large</formFactor>
-        <skipRecordTypeSelect>false</skipRecordTypeSelect>
-        <type>Flexipage</type>
-        <pageOrSobjectType>Campaign</pageOrSobjectType>
-    </actionOverrides>
-    <actionOverrides>
-        <actionName>View</actionName>
-        <comment>Action override created by Lightning App Builder during activation.</comment>
         <content>Prospecto_P_gina_de_registro4</content>
         <formFactor>Large</formFactor>
         <skipRecordTypeSelect>false</skipRecordTypeSelect>
@@ -63,8 +55,8 @@
         <pageOrSobjectType>standard-home</pageOrSobjectType>
     </actionOverrides>
     <brand>
-        <headerColor>#0070D2</headerColor>
-        <logo>Winter_27_175x65</logo>
+        <headerColor>#009FDB</headerColor>
+        <logo>ATTcambia1</logo>
         <logoVersion>1</logoVersion>
         <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
     </brand>
@@ -2702,7 +2694,6 @@
     <tabs>Color_Partidas_Oferta_Comercial__c</tabs>
     <tabs>Corrida_Financiera_Of_Com__c</tabs>
     <tabs>APN_Jasper_Data_Plan__c</tabs>
-    <tabs>CCP_InventarioOFA__c</tabs>
     <uiType>Lightning</uiType>
     <utilityBar>AT_T_Paternidades_UtilityBar</utilityBar>
 </CustomApplication>
