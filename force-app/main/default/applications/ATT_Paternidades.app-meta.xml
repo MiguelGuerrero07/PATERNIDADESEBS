@@ -2694,6 +2694,7 @@
     <tabs>Color_Partidas_Oferta_Comercial__c</tabs>
     <tabs>Corrida_Financiera_Of_Com__c</tabs>
     <tabs>APN_Jasper_Data_Plan__c</tabs>
+     <tabs>CCP_InventarioOFA__c</tabs>
     <uiType>Lightning</uiType>
     <utilityBar>AT_T_Paternidades_UtilityBar</utilityBar>
 </CustomApplication>
